@@ -57,7 +57,7 @@
   <main>
 <article id="english" lang="en" aria-labelledby="policy-en">
       <h1 id="policy-en">Privacy Policy</h1>
-      <p>Effective date <time datetime="2026-12-04">December 4, 2026</time></p>
+      <p>Effective date <time datetime="2026-12-15">December 15, 2026</time></p>
       <p>DBC operates FindNumberPath. This policy describes the information handled by the Android game and this policy website. Contact <a href="mailto:dbcooperk@gmail.com">dbcooperk@gmail.com</a> for privacy questions or support.</p>
 
       <h2>Game data on your device</h2>
@@ -66,8 +66,11 @@
 
       <h2>Advertising and Google Play services</h2>
       <p>FindNumberPath for Android uses Google AdMob for banner ads and optional rewarded ads. The Google Mobile Ads SDK may collect and share your IP address, which can indicate approximate location, interactions with the app or ads, diagnostics, and device or account identifiers, including the Android advertising ID where available and permitted. Google uses these data to serve and measure ads, for analytics, and to prevent fraud. Google describes its ads SDK as encrypting collected data in transit using TLS.</p>
-      <p>The initial Android internal test build uses Google's test ad units and has the Google User Messaging Platform (UMP) consent flow disabled. Test ads can still involve SDK data processing. Android builds using FindNumberPath’s own AdMob units are configured to request child-directed ad treatment and G-rated ad content. When a build enables UMP, Google can show a privacy form and make its privacy options available in game settings, depending on your region and whether a choice is required. You can also use the privacy and ad controls on your Android device or Google account.</p>
-      <p>The app includes a Google Play Billing component for store-price lookup. The current builds have no paid products configured for purchase. The app’s Firebase services are disabled.</p>
+      <p>The initial Android internal test build uses Google's test ad units and has the Google User Messaging Platform (UMP) consent flow disabled. Test ads can still involve SDK data processing. Earlier versions using FindNumberPath’s own AdMob units requested child-directed treatment and G-rated ads for everyone.</p>
+      <p>In Android version 1.0.11, you can enter your age or skip the question before the first ad request. The game uses your age on this device to determine your age group (under 13, 13–17 or 18 and over). It saves only that group or your choice to skip, never the exact age. If you skip or the group cannot be confirmed, the game makes no ad requests.</p>
+      <p>For players under 18, the game signals to Google that the player is below the age of consent, requests child-directed treatment and disables ad personalization. If Google allows ads, only a banner may appear on the results screen. Rewarded ads are disabled for these players.</p>
+      <p>For players aged 18 or over, Google UMP checks whether consent is needed. Depending on the region, Google may display a privacy form and offer privacy options in game settings. Banner and optional rewarded ads may be available. Being an adult does not automatically enable personalized ads. All ad requests use a G content limit. You can also use the privacy and ad controls on your Android device or Google account.</p>
+      <p>Some older versions included Google Play Billing to look up prices. Version 1.0.11 has no in-app purchases and does not request the Android advertising ID permission (AD_ID). Firebase services remain disabled.</p>
       <ul>
         <li><a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google Mobile Ads SDK data disclosure</a></li>
         <li><a href="https://support.google.com/admob/answer/6223431">Google AdMob advertising for families</a></li>
